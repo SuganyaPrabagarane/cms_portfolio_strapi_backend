@@ -1,0 +1,26 @@
+{
+  "collectionName": "components_project_projects",
+  "info": {
+    "displayName": "Project"
+  },
+  "options": {},
+  "attributes": {
+    "Project_Name": {
+      "type": "string"
+    },
+    "Project_Description": {
+      "type": "text"
+    },
+    "Project_Image": {
+      "type": "media",
+      "multiple": false,
+      "allowedTypes": [
+        "images"
+      ]
+    },
+    "Link": {
+      "type": "string"
+    }
+  },
+  "config": {}
+}

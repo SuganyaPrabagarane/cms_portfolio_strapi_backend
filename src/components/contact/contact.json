@@ -1,0 +1,19 @@
+{
+  "collectionName": "components_contact_contacts",
+  "info": {
+    "displayName": "Contact_Form"
+  },
+  "options": {},
+  "attributes": {
+    "Name": {
+      "type": "string"
+    },
+    "Email": {
+      "type": "email"
+    },
+    "Message": {
+      "type": "text"
+    }
+  },
+  "config": {}
+}
